@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Download Manager</string>
+    <string name="hint_url">http://example.com/file.mp4</string>
+    <string name="btn_download">Download</string>
+    <string name="empty_message">Let\'s download a file</string>
+    <string name="status_waiting">Waiting</string>
+    <string name="status_downloading">Downloading (%d%%)</string>
+    <string name="status_complete">Complete</string>
+    <string name="status_failed">Failed</string>
+    <string name="menu_open">Mở tập tin</string>
+    <string name="menu_delete">Xóa tập tin</string>
+    <string name="menu_details">Xem chi tiết</string>
+    <string name="menu_retry">Tải lại</string>
+</resources>

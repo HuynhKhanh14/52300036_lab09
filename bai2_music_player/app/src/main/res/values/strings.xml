@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Music Player</string>
+    <string name="btn_back">BACK</string>
+    <string name="btn_pause">PAUSE</string>
+    <string name="btn_play">PLAY</string>
+    <string name="btn_next">NEXT</string>
+    <string name="empty_songs">Không tìm thấy tập tin .mp3 nào trong bộ nhớ ngoài.\nHãy sao chép tập tin MP3 vào thư mục Music hoặc Download.</string>
+</resources>

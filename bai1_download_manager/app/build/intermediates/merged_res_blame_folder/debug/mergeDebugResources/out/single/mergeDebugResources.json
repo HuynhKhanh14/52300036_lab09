@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/layout_item_download.xml.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/layout/item_download.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_bg_btn_download.xml.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/bg_btn_download.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_ic_file_music.png.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/ic_file_music.png"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_ic_cloud_download.xml.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/ic_cloud_download.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_ic_file_office.png.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/ic_file_office.png"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/xml_file_paths.xml.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_ic_file_other.png.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/ic_file_other.png"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_ic_app_icon.xml.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/ic_app_icon.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_bg_edittext_url.xml.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/bg_edittext_url.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_ic_file_text.png.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/ic_file_text.png"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_bg_empty_circle.xml.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/bg_empty_circle.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_ic_file_image.png.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/ic_file_image.png"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_ic_file_archive.png.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/ic_file_archive.png"
+    },
+    {
+        "merged": "com.tdtu.lab09.downloadmanager.app-debug-32:/drawable_ic_file_movie.png.flat",
+        "source": "com.tdtu.lab09.downloadmanager.app-main-34:/drawable/ic_file_movie.png"
+    }
+]

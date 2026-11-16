@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/drawable_ic_app_icon.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/drawable/ic_app_icon.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/drawable_ic_notif_close.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/drawable/ic_notif_close.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/drawable_bg_control_btn.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/drawable/bg_control_btn.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/drawable_ic_notif_play.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/drawable/ic_notif_play.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/drawable_ic_notif_pause.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/drawable/ic_notif_pause.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/drawable_bg_song_circle.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/drawable/bg_song_circle.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/layout_item_song.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/layout/item_song.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/layout_activity_main.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/drawable_ic_notif_next.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/drawable/ic_notif_next.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/drawable_ic_music_note.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/drawable/ic_music_note.xml"
+    },
+    {
+        "merged": "com.tdtu.lab09.musicplayer.app-debug-33:/drawable_ic_notif_prev.xml.flat",
+        "source": "com.tdtu.lab09.musicplayer.app-main-35:/drawable/ic_notif_prev.xml"
+    }
+]

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#E91E63</color>
+    <color name="colorPrimary">#00897B</color>
+    <color name="colorPrimaryDark">#00695C</color>
+    <color name="controlButtonBg">#D8D8D8</color>
+    <color name="controlPanelBg">#EEEEEE</color>
+    <color name="dividerColor">#E0E0E0</color>
+    <color name="songIconRed">#E53935</color>
+    <color name="textPrimary">#424242</color>
+    <color name="textSecondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Music Player</string>
+    <string name="btn_back">BACK</string>
+    <string name="btn_next">NEXT</string>
+    <string name="btn_pause">PAUSE</string>
+    <string name="btn_play">PLAY</string>
+    <string name="empty_songs">Không tìm thấy tập tin .mp3 nào trong bộ nhớ ngoài.\nHãy sao chép tập tin MP3 vào thư mục Music hoặc Download.</string>
+    <style name="Theme.MusicPlayer" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+</resources>

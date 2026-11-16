@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#1E88E5</color>
+    <color name="colorPrimary">#388E3C</color>
+    <color name="colorPrimaryDark">#2E7D32</color>
+    <color name="dividerColor">#E0E0E0</color>
+    <color name="emptyCircleRed">#B73C2D</color>
+    <color name="statusComplete">#4CAF50</color>
+    <color name="statusDownloading">#1E88E5</color>
+    <color name="statusFailed">#F44336</color>
+    <color name="statusWaiting">#FF9800</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Download Manager</string>
+    <string name="btn_download">Download</string>
+    <string name="empty_message">Let\'s download a file</string>
+    <string name="hint_url">http://example.com/file.mp4</string>
+    <string name="menu_delete">Xóa tập tin</string>
+    <string name="menu_details">Xem chi tiết</string>
+    <string name="menu_open">Mở tập tin</string>
+    <string name="menu_retry">Tải lại</string>
+    <string name="status_complete">Complete</string>
+    <string name="status_downloading">Downloading (%d%%)</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_waiting">Waiting</string>
+    <style name="Theme.DownloadManager" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+</resources>
